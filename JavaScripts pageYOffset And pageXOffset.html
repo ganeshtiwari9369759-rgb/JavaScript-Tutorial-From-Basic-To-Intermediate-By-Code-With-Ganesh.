@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScripts pageYOffset And pageXOffset</title>
+    <style>
+        #box {
+            width: 5000px;
+            height: 500px;
+            background-color: red;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box"></div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure rem dolorem omnis, veritatis animi obcaecati quod
+        earum maiores praesentium culpa molestias autem modi facere nam, aspernatur unde rerum nostrum cumque temporibus
+        repellat. Repudiandae ipsa molestiae dolore asperiores porro dolores ex ab architecto totam sunt consequuntur
+        quo repellat suscipit exercitationem vero mollitia, iste labore! Repellendus fugiat quidem ipsam incidunt
+        facilis, illo quas dolorum! Velit voluptatum sit soluta temporibus enim vitae atque facere dolore quisquam?
+        Officia, ducimus voluptatem officiis ipsa distinctio in voluptate ratione quam nam, sunt nostrum incidunt
+        numquam corporis eius. Tenetur libero nulla provident voluptatem iste. Fugit neque consequatur consectetur,
+        culpa quibusdam illo adipisci necessitatibus dolores perspiciatis dicta, laudantium modi? Veniam, molestiae.
+        Velit, sunt! Eveniet eos exercitationem, accusantium facere error tempore, dicta praesentium voluptate nesciunt
+        optio rerum dignissimos perferendis iure voluptates facilis eligendi quos, quis libero cupiditate labore
+        ducimus. Molestias unde velit fugiat consequuntur provident qui! Omnis autem labore deserunt debitis neque.
+        Labore ipsum numquam, autem, reprehenderit voluptatibus hic eos, illo porro esse rem id. Voluptate, dolorum quod
+        blanditiis aspernatur iste alias ducimus placeat reiciendis, recusandae labore ipsum expedita provident
+        consequuntur quos, voluptatum error. Officiis minima libero dolorum dolorem incidunt tenetur exercitationem
+        repellendus culpa? Reprehenderit facere nihil quo? Laborum voluptates quibusdam beatae suscipit porro amet,
+        officia itaque. Expedita ratione fugiat molestias perspiciatis nobis autem impedit! Fugiat, laboriosam
+        provident. Accusamus ex ab at distinctio possimus asperiores fuga! Praesentium impedit iure corrupti excepturi
+        aspernatur quisquam veniam minima laudantium odio inventore ipsam aliquid fugiat vero sapiente, eum a ratione
+        eaque reprehenderit ipsum ullam perferendis, fuga tenetur sed molestias. Quo dicta dolorum harum expedita illo
+        corrupti iste excepturi labore esse quisquam at ducimus provident eveniet repellendus inventore exercitationem
+        atque velit beatae aliquid, facere fugiat aut. Dicta aperiam minima doloremque libero unde ullam veritatis
+        facilis soluta recusandae quae earum officia labore porro ipsa obcaecati amet, adipisci rerum vitae mollitia
+        quasi, illum modi! Eligendi similique sit sapiente ipsam temporibus numquam quaerat dicta sed! Voluptatum, ea.
+        Laborum distinctio officia impedit tenetur voluptas placeat delectus saepe rerum est, molestiae pariatur
+        repellendus exercitationem explicabo incidunt aliquam. Perspiciatis, recusandae velit fugiat sunt magnam esse
+        ullam quasi quia facilis quo. Assumenda nesciunt alias voluptas dicta quis delectus sit ratione obcaecati! Fuga,
+        maxime. Quia maxime nemo laboriosam aliquam saepe dignissimos recusandae, suscipit minima consectetur tenetur
+        voluptas veniam facilis nobis minus eum eveniet itaque quas enim ipsum delectus. Id laboriosam nesciunt
+        consequatur quos asperiores incidunt et pariatur quae non, voluptatum repudiandae, molestiae aliquam adipisci
+        quam. Voluptates, quod id porro reiciendis aperiam magni distinctio fugit eveniet illo dignissimos tenetur minus
+        ad sint, ut illum odit quae dolor cumque. Repellendus beatae iste laudantium qui, voluptate reprehenderit unde
+        atque ad, ipsa obcaecati officiis excepturi ipsum repudiandae alias eligendi eveniet provident nobis natus
+        doloremque porro quisquam facere explicabo harum? Atque ipsum numquam distinctio in? Perspiciatis eaque quos,
+        eos, quas cupiditate sequi aut, consequuntur provident voluptas fugit dignissimos quae natus necessitatibus
+        alias! Ullam, consectetur vitae fugiat labore, odit ab animi incidunt expedita libero laborum odio voluptates!
+        Cupiditate illo eius voluptates enim mollitia error natus tenetur fugit et. Dolores explicabo aliquam unde
+        facilis! Natus quis similique iure enim culpa odio obcaecati ratione cum odit tenetur, saepe id non eum,
+        adipisci deleniti at animi fuga iste eaque. Architecto explicabo cum reiciendis hic commodi inventore, qui
+        facilis magni velit animi eligendi consectetur nisi, praesentium aspernatur vero ullam, sit excepturi cumque
+        totam eum quis quaerat. Dolorem ducimus dicta fuga sapiente ratione exercitationem ad neque error praesentium
+        eaque non facilis dolores reiciendis aliquam quaerat tempora eius repellendus voluptates aliquid quis, velit
+        repudiandae molestias possimus temporibus. Nemo iure inventore perspiciatis distinctio quo incidunt quasi
+        consequatur aut provident, soluta quaerat. Ea id ipsum cum placeat molestias voluptate culpa totam alias nobis
+        dolorem animi accusantium dicta mollitia ut necessitatibus sed esse, quia soluta deleniti eius maxime magnam.
+        Ipsa minus sed dolorem exercitationem aperiam cum rem numquam ut labore, sunt aut harum libero, ipsam quasi
+        optio repellat iure similique. Provident earum blanditiis fugit porro, distinctio iusto odit unde architecto
+        dolorem perferendis beatae praesentium molestiae dicta expedita dignissimos magnam nesciunt saepe et asperiores
+        reiciendis consectetur commodi! Vitae dolorum quibusdam inventore quasi at repellat. Culpa cum vitae, amet quis
+        inventore dolore placeat commodi unde enim soluta quisquam, error labore nihil sequi expedita asperiores
+        laudantium fuga eius in libero reprehenderit! Amet distinctio ducimus natus corporis, accusamus, et fuga
+        eligendi, dicta consequatur temporibus rerum? Ipsa, maiores cumque? Sequi explicabo voluptates maiores,
+        repudiandae doloribus minima maxime ex adipisci unde sapiente tempora voluptas aliquid labore dolorem omnis
+        inventore? Aliquid praesentium sint corporis dignissimos dolore in veritatis dolores nemo modi, natus libero
+        quod culpa et optio, laboriosam, tempora nostrum earum consectetur quo laborum. Quidem dolorum minus aliquid
+        nemo, error, odit magnam ratione necessitatibus consectetur velit quas at. Consectetur aliquam ipsum sint,
+        laudantium amet atque at commodi odio accusamus quam omnis iure eum harum facilis earum molestiae nobis hic quia
+        aliquid voluptate aspernatur dignissimos accusantium culpa. Molestiae facere quis, voluptas officia ipsa
+        obcaecati? Repudiandae maiores delectus, placeat fugiat nemo reprehenderit rem aliquam vero dolores blanditiis
+        dolorum error, quam ut incidunt aspernatur soluta, quas dolor veniam dolorem excepturi doloribus. Sapiente,
+        iusto rerum amet quasi ducimus odio magnam facere, eligendi, quidem fugit autem reiciendis. Iusto, reprehenderit
+        quis eligendi ut sequi corrupti aliquam est nemo. Qui labore veritatis in alias atque? Maiores nostrum possimus
+        odit consequuntur est quos numquam totam magnam, velit, libero cumque, aspernatur eius nam quod! Optio sit
+        commodi, eveniet deleniti dolorum voluptate velit debitis nam? Voluptatum quas a laudantium ut dicta expedita
+        odit debitis officiis, ad animi, eum reiciendis repellendus magnam aut sunt possimus doloremque, perferendis
+        aspernatur harum vero delectus voluptates! Ipsum ea quisquam atque cum quibusdam commodi velit numquam maiores,
+        possimus, rem id necessitatibus corporis accusantium blanditiis perspiciatis deleniti ut dolore, a quam harum!
+        Deserunt, aspernatur veniam. Vel quibusdam totam, vitae amet perferendis aperiam aut, corporis minus est minima
+        commodi consectetur aliquid nihil ipsa sed dolorem optio? Quos, molestiae, ipsam officiis architecto ducimus
+        vitae provident dolores ipsum quaerat cupiditate amet obcaecati maiores. Ex eum quis nobis atque. Quam, iste
+        neque. Quaerat dolorum, eaque aut, sit quis amet, veniam in perspiciatis voluptatibus iste modi vero voluptatum
+        blanditiis. Deleniti rerum dolore facere eligendi quibusdam nobis illo dolor quas soluta beatae, sequi laborum
+        optio eum tempora sapiente. Perferendis provident possimus, modi accusantium, tempora voluptatum, repudiandae
+        nam tenetur maiores inventore vel. Optio quod quasi sed ratione earum, aliquam ab amet, delectus modi eveniet
+        labore, quisquam ut. Doloribus mollitia autem accusamus illo fugit culpa, et velit accusantium, suscipit eum
+        repellendus in, dignissimos error adipisci voluptatibus ratione deserunt inventore vitae corrupti? Similique sed
+        necessitatibus, odio amet incidunt beatae nostrum culpa ea et quisquam dignissimos dolorum numquam adipisci.
+        Quasi voluptates eius ipsum pariatur maxime necessitatibus dignissimos laborum sunt, quo ipsam distinctio labore
+        autem laboriosam minima ratione totam repellendus molestias corrupti perspiciatis laudantium dolorem esse.
+        Aperiam deserunt placeat atque omnis similique inventore officiis ullam, natus sit totam alias modi dicta
+        debitis ab rerum quo ipsum harum nihil provident esse nobis sapiente, facere rem! Sequi sapiente iusto vitae
+        alias aliquid, velit corporis. Asperiores, quod aperiam facere error ab dolor tenetur voluptatibus? Libero
+        doloremque quasi numquam officiis necessitatibus saepe, odio labore ullam exercitationem dolorum nesciunt iusto
+        itaque illo quis. Tempora vel sunt maxime expedita commodi, minima, veniam eligendi rerum saepe nihil velit,
+        iure consequuntur. Illum dolores nam, culpa magnam distinctio a molestiae accusantium quo quod dolore, iusto
+        facere. Magnam numquam ad at accusamus eaque. Deserunt commodi cum harum perferendis similique nam, quibusdam
+        placeat expedita assumenda repellendus laborum voluptatem recusandae maxime. Obcaecati, molestiae assumenda
+        impedit facere totam sit debitis reiciendis vitae laboriosam numquam ex iusto id magni perspiciatis non enim
+        porro rerum exercitationem corporis, natus magnam voluptatum voluptates! Dicta, reprehenderit omnis maxime nobis
+        quis similique praesentium itaque qui eveniet voluptas provident repudiandae natus corporis, eaque recusandae
+        nulla quas inventore. Quasi eaque vero non at autem ut, nisi dicta nam aliquam assumenda voluptates excepturi
+        perferendis aperiam, ratione veniam impedit a cumque. Dolorum modi beatae quisquam enim fugit non iure suscipit
+        necessitatibus maiores quod est repudiandae laboriosam, sit, iusto ad molestias quaerat animi ullam! Quidem,
+        culpa, autem dolore id, perferendis expedita quis doloribus cumque accusantium delectus iusto tempore nulla
+        animi quisquam quo pariatur. Iste doloribus distinctio magnam cupiditate voluptatibus quidem consectetur
+        repudiandae omnis unde nisi. Minima officia obcaecati, facilis cum itaque commodi libero. Reiciendis voluptas
+        enim nam quis eius, inventore illo rerum atque quisquam ut voluptate tenetur voluptatibus, quos ducimus, velit
+        dolorem ea blanditiis laborum accusantium. Beatae eaque repudiandae qui et totam. Deserunt vitae magni maiores,
+        alias assumenda ex hic minus, beatae vel officiis fugit sequi harum laboriosam illo a, voluptatum et? Iste
+        laudantium unde sed obcaecati delectus quae, iusto assumenda quidem voluptas fuga? Totam, voluptatibus fugit.
+        Iure veniam repudiandae molestias minima tenetur voluptate voluptatibus, doloremque ratione? Quidem perspiciatis
+        quia libero incidunt asperiores eligendi ipsam ab, eveniet iure repudiandae tempora labore ea, sint nesciunt
+        atque laudantium voluptas odit laboriosam! Velit, vero. Tempore atque quisquam eaque tempora recusandae enim
+        commodi architecto provident corrupti id, itaque ipsum, minima delectus ut eligendi tenetur aliquam modi velit
+        eius facilis. Expedita ut distinctio eum accusamus quisquam totam iste, debitis, animi ex atque laborum! Neque
+        esse, distinctio, nulla aliquid dolorem minima nobis iste repellendus officiis adipisci eaque id pariatur
+        cupiditate magnam beatae odit laborum, enim placeat blanditiis? Et necessitatibus, possimus vero esse corrupti
+        dicta. Hic enim eum, non veniam unde tempore atque. Dolore eius id magni consectetur doloremque quae repellendus
+        expedita cum iure. Accusamus quia ab ducimus blanditiis? Molestiae sequi velit ratione possimus, ipsa commodi
+        aspernatur beatae et quisquam doloribus itaque tempora aut debitis at magni sit aliquam molestias asperiores
+        perferendis dignissimos. Eos obcaecati, porro, neque sed, necessitatibus odio voluptatum accusamus animi
+        praesentium dolores doloremque. Error nulla placeat ratione quae? Facilis praesentium natus aliquam ea ipsa
+        neque quasi inventore suscipit reprehenderit? Ab, nemo facilis. Vero, quidem eveniet reprehenderit quam
+        dignissimos consequatur, illum expedita autem cupiditate doloribus perspiciatis modi molestiae unde excepturi
+        incidunt quasi sequi? Distinctio officia dolore facilis nulla dolor incidunt autem ea harum, maiores possimus
+        eum earum perferendis nostrum mollitia sequi laboriosam. Natus, fugit. Iusto harum nemo illo ipsam rem ratione
+        autem possimus libero vero doloremque impedit accusantium architecto in minus quam ab necessitatibus molestias
+        qui eos, omnis cupiditate magni? Amet quasi neque quam ipsum, architecto quibusdam velit! Aliquid quidem,
+        adipisci tempora sit, harum similique eaque qui incidunt et, doloremque doloribus debitis animi ipsum libero
+        velit ad quod expedita repellendus sint ipsa. Voluptas quod praesentium quos! Autem impedit illo recusandae?
+        Illum esse provident corporis velit ad placeat eos fugiat reiciendis alias veritatis quasi facere, voluptates
+        amet soluta quod? Suscipit minus, obcaecati at laudantium laborum perspiciatis accusamus quia ab nam
+        reprehenderit temporibus ipsa perferendis dolor a totam nostrum libero earum rerum soluta ex. A facere, nostrum
+        quasi omnis in consequuntur excepturi dolorem. Veritatis quibusdam iure amet aliquid ducimus, vel voluptates
+        accusantium. Eaque iusto eum quidem nam quos enim excepturi temporibus vel. Natus labore molestiae magni, animi
+        quidem necessitatibus. Consequatur, laudantium ea est maiores quam aperiam maxime beatae! Laboriosam,
+        praesentium deserunt vel nesciunt sapiente saepe minima placeat architecto, minus reiciendis magnam iusto
+        dolores optio molestiae doloremque iure autem maxime, veniam incidunt. Nihil sunt quaerat dolore ducimus iusto
+        dolorem exercitationem, suscipit optio non officia cumque culpa, cum adipisci? Voluptas, atque molestias
+        excepturi ad repudiandae molestiae accusantium iusto veritatis libero quia quo alias numquam temporibus neque
+        blanditiis vitae sit quam quaerat nostrum, quis aperiam tempora error sint? Laboriosam minima atque, hic minus
+        iure ducimus voluptas sapiente aspernatur similique placeat iste, pariatur adipisci non aliquam aliquid
+        accusantium dicta unde in consectetur qui quo. Omnis, recusandae quas suscipit quod temporibus praesentium vel,
+        consectetur aperiam nulla cupiditate ad assumenda velit dolorum magni quos, ullam perferendis ratione ipsum nam
+        laudantium voluptatum quasi tempora qui. Officiis consequuntur maxime nisi aspernatur error fugiat enim placeat,
+        ipsa nesciunt veritatis temporibus eum rem omnis deleniti praesentium ea ab quidem inventore iure quisquam ipsum
+        labore reiciendis ad in? Sunt laborum iste quas eos aspernatur consequatur dicta minus. Provident unde porro
+        voluptate eum earum recusandae harum repudiandae distinctio magnam possimus expedita dolore similique sunt in
+        consequatur nam, quam excepturi! Nihil necessitatibus iste eos consequuntur architecto nobis rerum accusantium
+        autem tenetur quae, blanditiis in enim eveniet iure, eius molestiae, doloribus hic deserunt libero! Voluptatum
+        doloribus explicabo atque!</p>
+    <script>
+        window.addEventListener("scroll", function () {
+            console.clear();
+            console.log("pageYOffset : " + window.pageYOffset);
+            console.log("pageXOffset : " + window.pageXOffset);
+        });
+    </script>
+
+
+</body>
+
+</html>

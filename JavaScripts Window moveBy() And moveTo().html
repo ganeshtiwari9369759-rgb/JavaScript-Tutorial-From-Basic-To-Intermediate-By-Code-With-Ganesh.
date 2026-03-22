@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScripts Window moveBy() And moveTo()</title>
+</head>
+
+<body>
+    <button onclick="openWindow()">Open Window</button>
+    <button onclick="moveWindow()">Move Window</button>
+    <script>
+        var myWindow;
+        function openWindow() {
+            myWindow = window.open("", "", "width=500px,height=200px,top=100px,left=100px");
+            myWindow.document.writeln("<p>This is My Window</p>");
+        }
+        function moveWindow() {
+            myWindow.moveTo(200, 200);
+            myWindow.moveBy(250, 250);
+            myWindow.focus();
+        }
+    </script>
+
+
+</body>
+
+</html>

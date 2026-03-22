@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScripts pageYOffset And pageXOffset</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        #box {
+            width: 500px;
+            height: 500px;
+            margin-top: 200px;
+            margin-left: 150px;
+            background-color: red;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi earum eveniet ipsa tempore placeat ad ullam vero
+        nostrum in. Beatae dolorum mollitia tempore corrupti illo facilis architecto facere similique tenetur, nulla
+        repudiandae nam dicta ut eum adipisci doloremque iste commodi, reprehenderit provident dolorem fugit enim nihil
+        fuga dolore! Esse doloribus labore eligendi minus ipsam veritatis voluptatem cupiditate non tempora eius
+        exercitationem, molestiae, enim nobis debitis nihil ratione reiciendis, quaerat impedit est iure distinctio
+        aperiam? Voluptatibus perspiciatis natus sequi. Blanditiis quia voluptatibus ad perspiciatis quos quidem
+        distinctio eveniet tenetur beatae labore. Fugit cum eos hic! Iure, saepe. In voluptatum doloremque expedita
+        incidunt harum animi doloribus esse modi, officiis necessitatibus dolores exercitationem distinctio omnis dolore
+        tempore totam quisquam quas amet quis, inventore, commodi autem reiciendis! Modi odio non obcaecati assumenda
+        illo ducimus quibusdam quas necessitatibus, commodi fugiat quam delectus iure atque unde voluptatibus pariatur,
+        sed earum explicabo nobis, quae provident eos odit cumque. Temporibus officia illum eos reprehenderit rerum
+        corrupti, delectus, vero iure repudiandae quam tempora minima nihil qui, earum neque provident non doloribus
+        ratione obcaecati. Natus laborum illo quia minima harum ipsum quisquam dicta voluptatum error, facere,
+        necessitatibus praesentium maxime. Laborum optio quidem nesciunt nobis iste, tempora corporis odit ullam cumque!
+    </p>
+    <div id="box"></div>
+    <script>
+        var a = document.querySelector("#box");
+        console.log("Box OffsetTop : " + a.offsetTop);
+        console.log("Box OffsetLeft : " + a.offsetLeft);
+    </script>
+
+
+</body>
+
+</html>

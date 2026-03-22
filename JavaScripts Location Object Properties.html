@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScripts Location Object Properties</title>
+</head>
+
+<body>
+    <button onclick="newFunction()">Click</button>
+    <br>
+    <hr>
+    <script>
+        function newFunction() {
+            location.reload();
+            location.assign("https://google.com");
+            location.replace("https://google.com");
+        }
+        document.writeln(location, "<br><hr>");
+        document.writeln(location.host, "<br><hr>");
+        document.writeln(location.hostname, "<br><hr>");
+        document.writeln(location.href, "<br><hr>");
+        document.writeln(location.port, "<br><hr>");
+        document.writeln(location.protocol, "<br><hr>");
+        document.writeln(location.hash, "<br><hr>");
+        document.writeln(location.search, "<br><hr>");
+    </script>
+
+</body>
+
+</html>

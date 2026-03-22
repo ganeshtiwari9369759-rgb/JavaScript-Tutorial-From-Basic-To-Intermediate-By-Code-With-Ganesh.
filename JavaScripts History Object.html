@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScripts History Object</title>
+</head>
+<body>
+    <button onclick="backFunction()">Back</button>
+    <button onclick="forwardFunction()">Forward</button>
+    <button onclick="goFunction()">Go Button</button>
+    <script>
+        function backFunction() {
+            history.back();
+        }
+        function forwardFunction() {
+            history.forward();
+        }
+
+        function goFunction() {
+            history.go(1);
+            history.go(-1);
+        }
+
+    </script>
+</body>
+
+</html>

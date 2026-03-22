@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScripts Window resizeBy() And resizeTO()</title>
+</head>
+
+<body>
+    <button onclick="openWindow()">Open Window</button>
+    <button onclick="resizeWindow()">Resize Window</button>
+    <script>
+        var myWindow;
+        function openWindow() {
+            myWindow = window.open("", "", "width=200px,height=200px,left=30px,top=30px");
+            myWindow.document.writeln("<p>This is My Window</p>");
+        }
+        function resizeWindow() {
+            myWindow.resizeTo(400, 400);
+            myWindow.resizeBy(400, 400);
+
+        }
+
+
+    </script>
+
+</body>
+
+</html>
